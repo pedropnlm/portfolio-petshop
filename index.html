@@ -214,7 +214,8 @@
       padding: 150px 0 90px;
       background:
         linear-gradient(115deg, rgba(7,17,31,.96) 0%, rgba(9,38,63,.9) 52%, rgba(16,185,129,.12) 100%),
-        url('https://images.unsplash.com/photo-1601758174114-e711c0cbaa69?auto=format&fit=crop&w=1600&q=80') center/cover;
+        url('https://images.unsplash.com/photo-1601758174114-e711c0cbaa69?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      background-color: #07111f;
       color: var(--white);
       overflow: hidden;
     }
@@ -659,6 +660,93 @@
       color: var(--green);
     }
 
+    .location {
+      background: linear-gradient(180deg, var(--ice) 0%, #fff 100%);
+    }
+
+    .location-grid {
+      display: grid;
+      grid-template-columns: .85fr 1.15fr;
+      gap: 34px;
+      align-items: stretch;
+      margin-top: 38px;
+    }
+
+    .location-info,
+    .map-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 30px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .location-info {
+      padding: 34px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .location-info h3 {
+      font-size: 1.55rem;
+      letter-spacing: -0.04em;
+      margin-bottom: 14px;
+      color: var(--dark);
+    }
+
+    .location-info p {
+      color: var(--muted);
+      line-height: 1.7;
+      margin-bottom: 18px;
+    }
+
+    .location-list {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+      margin: 10px 0 24px;
+      color: var(--muted);
+      font-weight: 650;
+    }
+
+    .location-list li {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+
+    .location-list i {
+      color: var(--green);
+      margin-top: 3px;
+    }
+
+    .location-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .location-actions .btn-secondary {
+      color: var(--blue-dark);
+      background: rgba(15, 76, 129, .08);
+      border: 1px solid var(--border);
+    }
+
+    .map-card {
+      padding: 14px;
+      min-height: 420px;
+    }
+
+    .map-card iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 390px;
+      border: 0;
+      border-radius: 22px;
+      display: block;
+    }
+
     .final-cta {
       padding: 90px 0;
       background:
@@ -768,6 +856,9 @@
     }
 
     @media (max-width: 980px) {
+      .location-grid {
+        grid-template-columns: 1fr;
+      }
       .mobile-toggle {
         display: block;
       }
@@ -1179,6 +1270,41 @@
           <div class="faq-item">
             <button class="faq-question">O site funciona bem no celular? <i class="fa-solid fa-plus"></i></button>
             <div class="faq-answer"><p>Sim. O modelo é totalmente responsivo e foi pensado para abrir bem em celular, tablet e computador.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section location" id="localizacao">
+      <div class="container">
+        <div class="reveal">
+          <span class="section-label"><i class="fa-solid fa-map-location-dot"></i> Localização</span>
+          <h2 class="section-title">Atendimento em Brasília e Região</h2>
+          <p class="section-text">A Pet Prime atende clientes em Brasília/DF e regiões próximas, oferecendo suporte rápido pelo WhatsApp para pedidos, dúvidas, entregas e agendamentos.</p>
+        </div>
+
+        <div class="location-grid">
+          <div class="location-info reveal">
+            <h3>Pet Prime Brasília</h3>
+            <p>Endereço fictício para demonstração de portfólio, sem vínculo com empresa real.</p>
+            <ul class="location-list">
+              <li><i class="fa-solid fa-location-dot"></i> Av. Pet Prime, 100 - Brasília/DF</li>
+              <li><i class="fa-solid fa-truck-fast"></i> Atendimento em Brasília e regiões próximas</li>
+              <li><i class="fa-brands fa-whatsapp"></i> Pedidos e agendamentos pelo WhatsApp</li>
+            </ul>
+            <div class="location-actions">
+              <a class="btn btn-primary" href="https://wa.me/5561983007760" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Chamar no WhatsApp</a>
+              <a class="btn btn-secondary" href="https://instagram.com/pedropnlm" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> Ver no Instagram</a>
+            </div>
+          </div>
+
+          <div class="map-card reveal">
+            <iframe
+              title="Mapa de Brasília/DF"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=Bras%C3%ADlia%2C%20DF%2C%20Brasil&output=embed">
+            </iframe>
           </div>
         </div>
       </div>
