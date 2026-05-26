@@ -311,11 +311,14 @@
       backdrop-filter: blur(18px);
     }
 
-    .hero-card img {
+    .hero-photo {
       border-radius: 28px;
       height: 520px;
-      object-fit: cover;
       width: 100%;
+      background:
+        linear-gradient(135deg, rgba(7,17,31,.08), rgba(16,185,129,.16)),
+        url('https://images.pexels.com/photos/4587998/pexels-photo-4587998.jpeg?auto=compress&cs=tinysrgb&w=1200') center/cover no-repeat;
+      background-color: #d9efe8;
     }
 
     .floating-box {
@@ -892,7 +895,7 @@
         grid-template-columns: 1fr;
       }
 
-      .hero-card img,
+      .hero-photo,
       .about-image img {
         height: 430px;
       }
@@ -926,7 +929,7 @@
         width: 100%;
       }
 
-      .hero-card img,
+      .hero-photo,
       .about-image img {
         height: 340px;
       }
@@ -1011,7 +1014,7 @@
         </div>
 
         <div class="hero-card reveal">
-          <img src="https://images.unsplash.com/photo-1601758064130-3977f8f4f4d6?auto=format&fit=crop&w=1000&q=80" alt="Cachorro feliz em ambiente de pet shop" />
+          <div class="hero-photo" role="img" aria-label="Cachorro feliz em ambiente de pet shop"></div>
           <div class="floating-price">Entrega, loja, clínica e cuidado pet</div>
           <div class="floating-box">
             <strong><i class="fa-solid fa-shield-dog"></i> Atendimento local de confiança</strong>
